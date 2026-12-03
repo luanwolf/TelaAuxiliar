@@ -1,0 +1,1 @@
+@C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /nologo /target:winexe /optimize /codepage:65001 /win32icon:"%~dp0app.ico" /resource:"%~dp0app.ico",app.ico /out:"%~dp0TelaAuxiliar.exe" "%~dp0TelaAuxiliar.cs"
